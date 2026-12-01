@@ -295,7 +295,7 @@ GEM
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
-    power_assert (3.0.1)
+    power_assert (3.1.0)
     prism (2.1.0)
     public_suffix (5.1.1)
     racc (1.8.1)
@@ -337,7 +337,7 @@ GEM
     securerandom (0.4.1)
     simpleidn (0.2.3)
     terminal-table (1.6.0)
-    test-unit (3.7.8)
+    test-unit (3.7.9)
       power_assert
     ttfunk (1.7.0)
     typhoeus (1.7.1)
